@@ -5,6 +5,8 @@
   </Configurations>
   <Project Path="Lab_06_1_1/Lab_06_1_1.vcxproj" />
   <Project Path="Lab_06_1_2/Lab_06_1_2.vcxproj" />
+  <Project Path="Lab_06_2_1/Lab_06_2_1.vcxproj" />
   <Project Path="UnitTest_06_1_1/UnitTest_06_1_1.vcxproj" />
   <Project Path="UnitTest_06_1_2/UnitTest_06_1_2.vcxproj" />
+  <Project Path="UnitTest_06_2_1/UnitTest_06_2_1.vcxproj" />
 </Solution>
